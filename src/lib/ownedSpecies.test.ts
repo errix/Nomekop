@@ -62,6 +62,13 @@ describe('owned-species seed (Eric’s first acquisitions)', () => {
       [663, 'talonflame', true],
       [705, 'sliggoo', true],
       [30, 'nidorina', true],
+      [490, 'manaphy', true],
+      [402, 'kricketune', true],
+      [303, 'mawile', true],
+      [498, 'tepig', true],
+      [494, 'victini', true],
+      [145, 'zapdos', true],
+      [133, 'eevee', true],
     ]);
 
     const byDex = Object.fromEntries(ownedJson.species.map((row) => [row.dex, row]));
@@ -203,6 +210,44 @@ describe('owned-species seed (Eric’s first acquisitions)', () => {
     expect(byDex[30]?.forms).toEqual({ base: true });
     expect(byDex[30]?.acquired).toEqual([
       { at: '2026-10-12T21:44:15.000Z', raw: 'Nidorina (Base) — via catalogs' },
+    ]);
+
+    expect(byDex[490]?.forms).toEqual({ base: true });
+    expect(byDex[490]?.acquired).toEqual([
+      { at: '2026-10-24T15:42:20-07:00', raw: 'Manaphy (Base) — via catalogs' },
+    ]);
+
+    expect(byDex[402]?.forms).toEqual({ base: true });
+    expect(byDex[402]?.acquired).toEqual([
+      { at: '2026-10-24T15:42:20-07:00', raw: 'Kricketune (Base) — via catalogs' },
+    ]);
+
+    expect(byDex[303]?.forms).toEqual({ base: true, mega: false });
+    expect(byDex[303]?.acquired).toEqual([
+      { at: '2026-10-24T15:42:20-07:00', raw: 'Mawile (Base) — via catalogs' },
+    ]);
+
+    expect(byDex[498]?.forms).toEqual({ base: true });
+    expect(byDex[498]?.acquired).toEqual([
+      { at: '2026-10-24T15:42:20-07:00', raw: 'Tepig (Base) — via catalogs' },
+    ]);
+
+    expect(byDex[494]?.forms).toEqual({ base: true });
+    expect(byDex[494]?.acquired).toEqual([
+      { at: '2026-10-24T15:42:20-07:00', raw: 'Victini (Base) — via catalogs' },
+    ]);
+
+    expect(byDex[145]?.forms).toEqual({ base: false, galarian: true });
+    expect(byDex[145]?.acquired).toEqual([
+      { at: '2026-10-24T15:43:16-07:00', raw: 'Zapdos (Galarian) — via catalogs' },
+    ]);
+
+    expect(byDex[133]?.forms).toEqual({ base: true, gigantamax: false });
+    expect(byDex[133]?.acquired).toEqual([
+      {
+        at: '2026-11-23T16:14:24-08:00',
+        raw: 'Eevee (Base) — Delta Reign 114/103 IR, via catalogs',
+      },
     ]);
   });
 
