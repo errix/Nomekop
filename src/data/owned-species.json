@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-15T18:50:45.000Z",
+  "updatedAt": "2026-12-05T03:12:18.000Z",
   "species": [
     {
       "key": "suicune",
@@ -334,6 +334,107 @@
         {
           "at": "2026-10-12T21:44:15.000Z",
           "raw": "Nidorina (Base) — via catalogs"
+        }
+      ]
+    },
+    {
+      "key": "manaphy",
+      "dex": 490,
+      "owned": true,
+      "forms": {
+        "base": true
+      },
+      "acquired": [
+        {
+          "at": "2026-10-24T15:42:20-07:00",
+          "raw": "Manaphy (Base) — via catalogs"
+        }
+      ]
+    },
+    {
+      "key": "kricketune",
+      "dex": 402,
+      "owned": true,
+      "forms": {
+        "base": true
+      },
+      "acquired": [
+        {
+          "at": "2026-10-24T15:42:20-07:00",
+          "raw": "Kricketune (Base) — via catalogs"
+        }
+      ]
+    },
+    {
+      "key": "mawile",
+      "dex": 303,
+      "owned": true,
+      "forms": {
+        "base": true,
+        "mega": false
+      },
+      "acquired": [
+        {
+          "at": "2026-10-24T15:42:20-07:00",
+          "raw": "Mawile (Base) — via catalogs"
+        }
+      ]
+    },
+    {
+      "key": "tepig",
+      "dex": 498,
+      "owned": true,
+      "forms": {
+        "base": true
+      },
+      "acquired": [
+        {
+          "at": "2026-10-24T15:42:20-07:00",
+          "raw": "Tepig (Base) — via catalogs"
+        }
+      ]
+    },
+    {
+      "key": "victini",
+      "dex": 494,
+      "owned": true,
+      "forms": {
+        "base": true
+      },
+      "acquired": [
+        {
+          "at": "2026-10-24T15:42:20-07:00",
+          "raw": "Victini (Base) — via catalogs"
+        }
+      ]
+    },
+    {
+      "key": "zapdos",
+      "dex": 145,
+      "owned": true,
+      "forms": {
+        "base": false,
+        "galarian": true
+      },
+      "acquired": [
+        {
+          "at": "2026-10-24T15:43:16-07:00",
+          "raw": "Zapdos (Galarian) — via catalogs"
+        }
+      ]
+    },
+    {
+      "key": "eevee",
+      "dex": 133,
+      "owned": true,
+      "forms": {
+        "base": true,
+        "gigantamax": false
+      },
+      "acquired": [
+        {
+          "at": "2026-11-23T16:14:24-08:00",
+          "raw": "Eevee (Base) — Delta Reign 114/103 IR, via catalogs"
         }
       ]
     }
